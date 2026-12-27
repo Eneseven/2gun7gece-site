@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İletişim · 2 gün 7 gece</title>
+<meta name="description" content="İletişim">
+<link rel="canonical" href="https://2gun7gece.com/iletisim.html">
+<meta property="og:site_name" content="2 gün 7 gece"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="İletişim · 2 gün 7 gece"><meta property="og:description" content="İletişim">
+
+<link rel="alternate" type="application/atom+xml" title="2 gün 7 gece" href="https://2gun7gece.com/feed.xml">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="stil.css">
+
+</head><body>
+<div class="tarih-serit"><div class="ic"><span class="bugun" id="bugun"><b>28 Aralık 2026</b> Pazartesi</span><span class="saat" id="saat"></span><span class="hava" id="hava"></span><span class="sosyal"><a href="https://www.youtube.com/@2gun7gece" rel="noopener" target="_blank">YouTube</a><a href="https://www.tiktok.com/@2gun7gece" rel="noopener" target="_blank">TikTok</a><a href="https://www.instagram.com/2gun7gece/" rel="noopener" target="_blank">Instagram</a></span></div></div>
+<header class="bas"><div class="ic">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="2 gün 7 gece"></a>
+  <div class="bas-sag"><p class="slogan">İş dünyasının perde arkası.</p>
+  <nav><a class="ana" href="gundem/index.html">Gündem</a><a class="ana" href="dosyalar.html">Dosyalar</a><a class="ana" href="bulten/index.html">Haftalık bülten</a><i></i><a href="kategori/turkiye.html">Türkiye</a><a href="kategori/piyasa.html">Piyasa</a><a href="kategori/teknoloji.html">Teknoloji</a><a href="kategori/sirketler.html">Şirket hikâyeleri</a><a href="kategori/oyun.html">Oyun ve eğlence</a><a href="kategori/luks.html">Lüks</a></nav></div>
+</div></header>
+<main class="ic"><article class="duz"><h1 class="sayfa-bas">İletişim</h1><p>Bize e-postayla ya da sosyal medya hesaplarımızdan ulaşabilirsiniz.</p><p><b>E-posta:</b> <a href='mailto:2gun7gece@gmail.com'>2gun7gece@gmail.com</a></p><p><b>Sosyal medya:</b> <a href="https://www.youtube.com/@2gun7gece" rel="noopener" target="_blank">YouTube</a> · <a href="https://www.tiktok.com/@2gun7gece" rel="noopener" target="_blank">TikTok</a> · <a href="https://www.instagram.com/2gun7gece/" rel="noopener" target="_blank">Instagram</a></p><p>Düzeltme, kaynak önerisi ve haber ipuçları için de aynı adresler geçerlidir.</p></article></main>
+<footer class="ayak"><div class="ic">
+  <div><img src="img/logo-beyaz.png" alt="2 gün 7 gece" class="ayak-logo"><p>İş dünyasının perde arkası.</p></div>
+  <div class="ayak-link"><b>Site</b><a href="gundem/index.html">Gündem</a><a href="dosyalar.html">Dosyalar</a><a href="bulten/index.html">Haftalık bülten</a><a href="feed.xml">RSS</a></div>
+  <div class="ayak-link"><b>Kurumsal</b><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a><a href="gizlilik.html">Gizlilik</a></div>
+  <div class="ayak-link"><b>Bize ulaşın</b><a href="mailto:2gun7gece@gmail.com">2gun7gece@gmail.com</a><a href="https://www.youtube.com/@2gun7gece" rel="noopener" target="_blank">YouTube</a><a href="https://www.tiktok.com/@2gun7gece" rel="noopener" target="_blank">TikTok</a><a href="https://www.instagram.com/2gun7gece/" rel="noopener" target="_blank">Instagram</a></div>
+</div><div class="ic ayak-not">© 2026 2 gün 7 gece · İçerikler yatırım tavsiyesi değildir. · Hava durumu: <a href="https://open-meteo.com/" rel="noopener" target="_blank">Open-Meteo</a></div></footer>
+<script>
+(function () {
+  var S = [["İstanbul", 41.01, 28.98], ["Ankara", 39.93, 32.86], ["İzmir", 38.42, 27.14]], G = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'], A = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+  function saat() {
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', year: 'numeric', month: 'numeric', day: 'numeric', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      var g = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
+      document.getElementById('bugun').innerHTML = '<b>' + (+p.day) + ' ' + A[p.month - 1] + ' ' + p.year + '</b> ' + G[g];
+      document.getElementById('saat').textContent = p.hour + '.' + p.minute;
+    } catch (e) {}
+  }
+  saat(); setInterval(saat, 15000);
+  function durum(k) { return k === 0 ? 'açık' : k <= 2 ? 'parçalı bulutlu' : k === 3 ? 'bulutlu' : k <= 48 ? 'sisli' : k <= 57 ? 'çisenti' : k <= 67 ? 'yağmurlu' : k <= 77 ? 'karlı' : k <= 82 ? 'sağanak' : k <= 86 ? 'kar sağanağı' : 'gök gürültülü'; }
+  function yaz(d) {
+    var el = document.getElementById('hava'); el.textContent = '';
+    d.forEach(function (x, i) { var s = document.createElement('span'); var b = document.createElement('b'); b.textContent = S[i][0]; s.appendChild(b);
+      s.appendChild(document.createTextNode(' ' + Math.round(x[0]) + '°')); var e = document.createElement('em'); e.textContent = ' ' + durum(x[1]); s.appendChild(e); el.appendChild(s); });
+  }
+  try {
+    var c = JSON.parse(sessionStorage.getItem('hava') || 'null');
+    if (c && Date.now() - c.t < 18e5) { yaz(c.d); return; }
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=' + S.map(function (x) { return x[1]; }) + '&longitude=' + S.map(function (x) { return x[2]; }) + '&current=temperature_2m,weather_code&timezone=Europe%2FIstanbul')
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { var d = (Array.isArray(j) ? j : [j]).map(function (x) { return [x.current.temperature_2m, x.current.weather_code]; });
+        if (d.length !== S.length || d.some(function (x) { return typeof x[0] !== 'number'; })) return; yaz(d); try { sessionStorage.setItem('hava', JSON.stringify({ t: Date.now(), d: d })); } catch (e) {} })
+      .catch(function () {});
+  } catch (e) {}
+})();
+</script>
+</body></html>

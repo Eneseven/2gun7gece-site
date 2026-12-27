@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2 gün 7 gece · Haftalık Bülten · Sayı 1</title>
+<style>
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../font/barlow-condensed-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BA, U+2212; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../font/barlow-condensed-latin-ext-700-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../font/barlow-condensed-latin-800-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BA, U+2212; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 800; src: url("../font/barlow-condensed-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 900; src: url("../font/barlow-condensed-latin-900-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BA, U+2212; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 900; src: url("../font/barlow-condensed-latin-ext-900-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+
+  :root {
+    --sari: #E8EC63; --ink: #111214; --kagit: #F7F6F0; --kagit2: #ECE9DE;
+    --ikincil: #5E5D5B; --cizgi: rgba(17,18,20,0.14); --risk: #C8102E; --artis: #0F774E;
+    --baslik: "Barlow Condensed", "Arial Narrow", sans-serif;
+    --govde: Inter, -apple-system, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--kagit2); color: var(--ink); }
+  body { font-family: var(--govde); -webkit-font-smoothing: antialiased; }
+  .sayfa { width: 1080px; margin: 0 auto; background: var(--kagit); padding: 56px 64px 48px; }
+  @media (max-width: 760px) { .sayfa { width: 100%; padding: 28px 16px; } .dizin { grid-template-columns: 1fr 1fr 1fr !important; } .mans > *, .ikili > *, .uclu > * { min-width: 0; } .manset-baslik { font-size: 54px !important; } .dizin div:nth-child(3n+1) { padding-left: 0; } .kunye { text-align: left; } .ust img { height: 80px; } .kiyas .sira { grid-template-columns: 1fr 96px !important; } .kiyas .sira .bar { grid-column: 1 / -1; grid-row: 2; } .alt { grid-template-columns: 1fr !important; } .hesap { min-width: 0; } .ikili > article + article, .uclu > article + article { border-left: 0; padding-left: 0; } .slogan { flex-direction: column; align-items: flex-start; gap: 4px; } .ust, .ikili, .uclu, .mans, .rakamlar { grid-template-columns: 1fr !important; } .manset-baslik { font-size: 64px !important; } }
+
+  /* künye */
+  .ust { display: grid; grid-template-columns: auto 1fr; align-items: end; gap: 28px; padding-bottom: 20px; border-bottom: 4px solid var(--ink); }
+  .ust img { height: 118px; display: block; }
+  .kunye { text-align: right; }
+  .kunye .tur { font-family: var(--baslik); font-weight: 900; font-size: 46px; letter-spacing: 0.5px; line-height: 1; text-transform: uppercase; }
+  .kunye .tur mark { background: var(--sari); color: var(--ink); padding: 0 10px; }
+  .kunye .alt { margin-top: 10px; font-size: 17px; font-weight: 600; color: var(--ikincil); letter-spacing: 0.4px; }
+  .slogan { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--cizgi); font-size: 16px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+  .slogan span:last-child { color: var(--ikincil); font-weight: 600; letter-spacing: 0.6px; text-transform: none; }
+
+  /* içindekiler */
+  .dizin { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; margin: 22px 0 30px; border-top: 1px solid var(--cizgi); border-bottom: 1px solid var(--cizgi); }
+  .dizin div { padding: 12px 12px 12px 0; font-size: 15px; font-weight: 700; line-height: 1.25; border-right: 1px solid var(--cizgi); padding-left: 12px; }
+  .dizin div:first-child { padding-left: 0; }
+  .dizin div:last-child { border-right: 0; }
+  .dizin b { display: block; font-family: var(--baslik); font-weight: 900; font-size: 26px; line-height: 1; margin-bottom: 4px; }
+
+  .etiket { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; padding: 5px 9px; background: var(--sari); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 6px; }
+  .etiket.koyu { background: var(--ink); color: var(--kagit); }
+  .kaynak { margin-top: 12px; font-size: 13px; font-weight: 600; color: var(--ikincil); }
+  .kredi { font-size: 11.5px; color: var(--ikincil); margin-top: 6px; }
+  h2 { font-family: var(--baslik); font-weight: 800; font-size: 44px; line-height: 0.98; margin: 12px 0 12px; letter-spacing: -0.2px; }
+  h3 { font-family: var(--baslik); font-weight: 800; font-size: 34px; line-height: 1; margin: 12px 0 10px; }
+  p { font-size: 17.5px; line-height: 1.55; margin: 0; }
+
+  /* manşet */
+  .mans { display: grid; grid-template-columns: 1.55fr 1fr; gap: 40px; padding-bottom: 34px; border-bottom: 4px solid var(--ink); }
+  .manset-baslik { font-family: var(--baslik); font-weight: 900; font-size: 88px; line-height: 1.02; letter-spacing: -1px; margin: 14px 0 18px; text-transform: uppercase; }
+  .manset-baslik mark { background: var(--sari); color: var(--ink); padding: 0 8px; line-height: 1.02; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .mans p { font-size: 19px; }
+  .kutu { align-self: start; background: var(--ink); color: var(--kagit); border-radius: 18px; padding: 28px 28px 22px; display: flex; flex-direction: column; gap: 18px; }
+  .kutu img { height: 64px; align-self: flex-start; }
+  .sayi { border-top: 1px solid rgba(247,246,240,0.22); padding-top: 14px; }
+  .sayi b { display: block; font-family: var(--baslik); font-weight: 900; font-size: 60px; line-height: 0.95; color: var(--sari); }
+  .sayi span { font-size: 15px; color: rgba(247,246,240,0.82); line-height: 1.4; }
+  .kiyas { margin-top: 22px; }
+  .kiyas .sira { display: grid; grid-template-columns: 200px 1fr 128px; align-items: center; gap: 14px; margin: 10px 0; font-size: 15px; font-weight: 700; }
+  .kiyas .bar { height: 22px; background: var(--kagit2); border-radius: 6px; overflow: hidden; }
+  .kiyas .bar i { display: block; height: 100%; background: var(--ink); border-radius: 6px; }
+  .kiyas .bar i.vurgu { background: var(--sari); border: 1.5px solid var(--ink); }
+  .kiyas .deger { font-family: var(--baslik); font-weight: 800; font-size: 24px; text-align: right; white-space: nowrap; }
+
+  /* ikili ve üçlü sıralar */
+  .ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 34px 0; border-bottom: 1px solid var(--cizgi); }
+  .uclu { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 34px; padding: 34px 0; border-bottom: 4px solid var(--ink); }
+  .ikili > article + article, .uclu > article + article { border-left: 1px solid var(--cizgi); padding-left: 34px; }
+  .foto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; display: block; }
+  .foto.kare { aspect-ratio: 4 / 3; }
+  .kisi { display: flex; gap: 14px; align-items: center; margin-top: 16px; }
+  .kisi img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 3px solid var(--ink); }
+  .kisi div { font-size: 14px; font-weight: 600; color: var(--ikincil); line-height: 1.35; }
+  .kisi b { display: block; font-size: 16px; color: var(--ink); }
+
+  .mini { margin: 6px 0 14px; }
+  .mini .sira { display: grid; grid-template-columns: 88px 1fr 78px; align-items: center; gap: 10px; margin: 8px 0; font-size: 13.5px; font-weight: 700; }
+  .mini .bar { height: 16px; background: var(--kagit2); border-radius: 5px; overflow: hidden; }
+  .mini .bar i { display: block; height: 100%; border-radius: 5px; }
+  .mini .deger { font-family: var(--baslik); font-weight: 800; font-size: 20px; text-align: right; white-space: nowrap; }
+  .dev { font-family: var(--baslik); font-weight: 900; font-size: 64px; line-height: 0.95; margin: 6px 0 4px; }
+  .dev small { font-size: 26px; font-weight: 800; }
+  .risk { color: var(--risk); }
+
+  /* rakamlar şeridi */
+  .rakamlar { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--sari); border: 2px solid var(--ink); border-radius: 18px; margin: 34px 0 30px; }
+  .rakamlar div { padding: 20px 22px; border-right: 1.5px solid var(--ink); }
+  .rakamlar div:last-child { border-right: 0; }
+  .rakamlar b { display: block; font-family: var(--baslik); font-weight: 900; font-size: 50px; line-height: 0.95; }
+  .rakamlar span { font-size: 14px; font-weight: 700; line-height: 1.35; display: block; margin-top: 6px; }
+
+  .alt { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: start; }
+  .kaynaklar { font-size: 12.5px; color: var(--ikincil); line-height: 1.6; }
+  .kaynaklar b { color: var(--ink); }
+  .hesap { background: var(--ink); color: var(--kagit); border-radius: 14px; padding: 18px 22px; font-size: 15px; font-weight: 700; line-height: 1.6; min-width: 300px; }
+  .hesap span { color: var(--sari); }
+</style>
+</head>
+<body>
+<main class="sayfa">
+
+  <header class="ust">
+    <img src="../img/logo.png" alt="2 gün 7 gece">
+    <div class="kunye">
+      <div class="tur"><mark>Haftalık bülten</mark></div>
+      <div class="alt">Sayı 1 · 23 Kasım 2026, Pazartesi · 16–22 Kasım haftası</div>
+    </div>
+  </header>
+  <div class="slogan"><span>İş dünyasının perde arkası.</span><span>Bu hafta 6 dosya, hepsi kaynaklı</span></div>
+
+  <nav class="dizin">
+    <div><b>01</b>GTA VI'nın ilk günü</div>
+    <div><b>02</b>167 yıllık soruya iki ispat</div>
+    <div><b>03</b>Apple'ın Türkiye hamlesi</div>
+    <div><b>04</b>Boş kalan coin yemeği</div>
+    <div><b>05</b>Donan fonlarda son durum</div>
+    <div><b>06</b>Bulgari'nin Osmanlı kökü</div>
+  </nav>
+
+  <!-- MANŞET -->
+  <section class="mans">
+    <article>
+      <span class="etiket">01 · Manşet · Oyun</span>
+      <div class="manset-baslik">GTA VI bir günde <mark>3,79 milyar dolar</mark> sattı</div>
+      <p>Take-Two'nun 20 Kasım tarihli SEC bildirimine göre Grand Theft Auto VI, 19 Kasım'daki çıkış gününün sonunda dünya genelinde yaklaşık 3,79 milyar dolarlık perakende satışa ulaştı. Rakam şirketin kendi tahmini. Şirket bunu "her mecrada eğlence rekoru" olarak duyurdu.</p>
+      <div class="kiyas">
+        <div class="sira"><span>GTA VI · ilk gün (2026)</span><div class="bar"><i class="vurgu" style="width:100%"></i></div><span class="deger">3,79 mlr $</span></div>
+        <div class="sira"><span>Avengers: Endgame · tüm gösterim</span><div class="bar"><i style="width:77.6%"></i></div><span class="deger">2,94 mlr $</span></div>
+        <div class="sira"><span>GTA V · ilk gün (2013)</span><div class="bar"><i style="width:21.1%"></i></div><span class="deger">0,80+ mlr $</span></div>
+      </div>
+      <div class="kaynak">Kaynak: Take-Two 8-K, 20 Kas 2026 · Take-Two bülteni, 18 Eyl 2013 · Box Office Mojo, 22 Kas 2026</div>
+    </article>
+    <aside class="kutu">
+      <img src="../img/bulten/gta6.svg" alt="Grand Theft Auto VI logosu">
+      <div class="sayi"><b>32,5 milyon</b><span>kopya çıkıştan önce satıldı; tüm platformlarda rekor</span></div>
+      <div class="sayi"><b>99</b><span>Metacritic puanı</span></div>
+      <div class="sayi"><b>800+ mn $</b><span>GTA V'in 2013'teki ilk gün satışı (şirket tahmini)</span></div>
+      <div class="sayi"><b>235 milyon</b><span>GTA V'in bugüne kadar mağazalara gönderilen kopyası ("nearly", şirket)</span></div>
+    </aside>
+  </section>
+
+  <!-- İKİLİ -->
+  <section class="ikili">
+    <article>
+      <span class="etiket">02 · Bilim ve yapay zekâ</span>
+      <h2>167 yıllık soruya aynı gün iki ispat</h2>
+      <p>1859'dan beri çözülemeyen Riemann Hipotezi için 20 Kasım'da iki ayrı ispat duyuruldu. Anthropic'te çalışan Levent Alpöge, Claude ile hazırladığı 17 milyon satırlık Lean ispatını yayımladı; Lean topluluğu "doğru olduğuna tam güvenimiz var" dedi. Aynı gün Stanford'dan Alessandro Masullo yapay zekâ kullanmadan yazdığı ispatı duyurdu. İkisi de henüz hakemli dergide doğrulanmadı; 1 milyon dolarlık Clay ödülü için bu şart.</p>
+      <div class="kisi">
+        <img src="../img/bulten/levent_alpoge.jpg" alt="Levent Alpöge">
+        <div><b>Levent Alpöge</b>Anthropic teknik ekip<br><span class="kredi">Foto: Marlene Ruf · CC BY-SA 2.0 de · Wikimedia Commons</span></div>
+      </div>
+      <div class="kaynak">Kaynak: AP, 21 Kas · Lean topluluk bildirisi, 21 Kas · Scientific American, 20 Kas 2026</div>
+    </article>
+    <article>
+      <span class="etiket">03 · Türkiye</span>
+      <h2>Apple, ABD dışındaki ilk üretim akademisini Ankara'ya kuruyor</h2>
+      <img class="foto" src="../img/bulten/apple_zorlu.jpg" alt="Apple Zorlu Center mağazası, İstanbul">
+      <div class="kredi">Foto: BSRF · CC BY-SA 4.0 · Wikimedia Commons (Apple Zorlu Center)</div>
+      <p style="margin-top:12px">İstanbul'a 2027'de geliştirici akademisi ve geliştirici merkezi geliyor; Ankara'daki üretim akademisi 2028'de açılacak. Geliştirici akademisi 9 ay sürecek ve ücretsiz olacak. Apple'ın dünyada 19 akademisi var; 3 yılda açılacak 5 yeni akademinin ilki İstanbul. Yatırım tutarı açıklanmadı.</p>
+      <div class="kaynak">Kaynak: Apple Newsroom, 9 Kas 2026 · Forbes Türkiye, 10 Kas 2026</div>
+    </article>
+  </section>
+
+  <!-- ÜÇLÜ -->
+  <section class="uclu">
+    <article>
+      <span class="etiket">04 · Kripto</span>
+      <h3>Trump'ın coin yemeğinde masa boşaldı</h3>
+      <div class="mini">
+        <div class="sira"><span>Mayıs 2025</span><div class="bar"><i style="width:100%;background:var(--ink)"></i></div><span class="deger">148 mn $</span></div>
+        <div class="sira"><span>Kasım 2026</span><div class="bar"><i style="width:5.8%;background:var(--risk)"></i></div><span class="deger risk">8,6 mn $</span></div>
+      </div>
+      <p>İkinci yemek için 185 kişi davet edildi; sıralamadaki 130 cüzdanın toplam varlığı 8,6 milyon dolar. İlk yemekte 220 cüzdan 148 milyon dolar tutuyordu: %94 düşüş. Coin, 74 doların üstündeki 2025 zirvesinden yaklaşık 0,92 dolara indi.</p>
+      <div class="kaynak">Kaynak: Reuters, 16 Kas 2026</div>
+    </article>
+    <article>
+      <span class="etiket">05 · Piyasa</span>
+      <h3>Donan fonlarda ödemeler sürüyor</h3>
+      <div class="dev">455.758</div>
+      <div style="font-size:14px;font-weight:700;color:var(--ikincil);margin-bottom:12px">yatırımcının parası 131 fonda dondu</div>
+      <p>SPK'nın 17 Eylül'de tasfiyeye aldığı fonlarda, AA'nın aktardığına göre 444.987 yatırımcıya en az bir ödeme yapıldı; toplam yaklaşık 161 milyar ₺. 1 milyon ₺'ye kadar ara ödeme 131 fonun 110'unda tamamlandı.</p>
+      <div class="kaynak">Kaynak: SPK açıklaması (SOL, NTV) · AA, 18 Kas 2026</div>
+    </article>
+    <article>
+      <span class="etiket">06 · Lüks</span>
+      <h3>Bulgari'nin kökü Osmanlı'dan kaçan bir gümüşçü</h3>
+      <img class="foto kare" src="../img/bulten/bulgari_condotti.jpg" alt="Bvlgari Via Condotti mağazası, Roma">
+      <div class="kredi">Foto: Antonio Barella · CC BY-SA 4.0 · Wikimedia Commons</div>
+      <p style="margin-top:10px">Paolo Bulgari 89 yaşında öldü. Dedesi Sotirios Voulgaris, Osmanlı yönetiminden kaçan Epirli bir gümüşçüydü; ilk dükkân 1884'te Roma'da açıldı. Aile 2011'de kontrolü yaklaşık 3,7 milyar euroya LVMH'ye sattı.</p>
+      <div class="kaynak">Kaynak: AP, 22 Kas · Euronews, 21 Kas 2026</div>
+    </article>
+  </section>
+
+  <!-- RAKAMLAR -->
+  <section class="rakamlar">
+    <div><b>3,79 mlr $</b><span>GTA VI'nın ilk gün satışı (şirket tahmini)</span></div>
+    <div><b>1859</b><span>Riemann Hipotezi'nin ortaya atıldığı yıl</span></div>
+    <div><b>−%94</b><span>coin yemeği masasındaki paranın düşüşü</span></div>
+    <div><b>2028</b><span>Apple Ankara üretim akademisinin açılışı</span></div>
+  </section>
+
+  <footer class="alt">
+    <div class="kaynaklar">
+      <b>Kaynaklar.</b> Take-Two SEC 8-K (20 Kas 2026) · Box Office Mojo · AP · Reuters · Scientific American · Lean topluluk bildirisi · Apple Newsroom · Forbes Türkiye · SPK açıklaması · AA · Euronews. "HABERE GÖRE" bilgiler ilgili yayının aktarımıdır; şirket tahminleri böyle belirtilmiştir.<br>
+      Logolar yalnız tanımlama amaçlıdır. Fotoğraflar açık lisanslıdır, kaynakları görsellerin altında. Yatırım tavsiyesi değildir.
+    </div>
+    <div class="hesap">Videoların tamamı<br><span>@2gun7gece</span> · TikTok · YouTube<br>Instagram · X</div>
+  </footer>
+
+</main>
+</body>
+</html>
