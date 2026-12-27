@@ -1,8 +1,9 @@
+/* Not: küçük ı (U+0131) 'latin' dosyasında, ₺ ve İ ş ğ 'latin-ext' dosyasında; aralıklar buna göre (yanlış aralıkta ı yedek yazı tipine düşüyordu). */
 /* 2 gün 7 gece · site stili (28 Ara 2026: tarihli bülten düzeni). Kırık beyaz zemin, siyah yazı, sarı vurgu. */
-@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-display: swap; src: url("font/barlow-condensed-latin-800-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BA, U+2212; }
-@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-display: swap; src: url("font/barlow-condensed-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
-@font-face { font-family: "Barlow Condensed"; font-weight: 900; font-display: swap; src: url("font/barlow-condensed-latin-900-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BA, U+2212; }
-@font-face { font-family: "Barlow Condensed"; font-weight: 900; font-display: swap; src: url("font/barlow-condensed-latin-ext-900-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-display: swap; src: url("font/barlow-condensed-latin-800-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-display: swap; src: url("font/barlow-condensed-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20C0; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 900; font-display: swap; src: url("font/barlow-condensed-latin-900-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 900; font-display: swap; src: url("font/barlow-condensed-latin-ext-900-normal.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20C0; }
 
 :root { --sari: #E8EC63; --ink: #111214; --kagit: #F7F6F0; --kagit2: #ECE9DE; --ikincil: #5E5D5B; --cizgi: rgba(17,18,20,0.14);
   --baslik: "Barlow Condensed", "Arial Narrow", sans-serif; --govde: Inter, -apple-system, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
