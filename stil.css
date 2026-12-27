@@ -64,6 +64,11 @@ img { max-width: 100%; }
 .akis .madde .kaynak { font-size: 13px; color: var(--ikincil); font-weight: 600; }
 .akis .madde .kaynak a { color: var(--ink); font-weight: 700; text-decoration-color: var(--sari); text-decoration-thickness: 3px; text-underline-offset: 2px; }
 .akis .madde:target { background: rgba(232,236,99,0.28); margin: 0 -12px; padding-left: 12px; padding-right: 12px; border-radius: 10px; }
+.akis .madde.fotolu { grid-template-columns: 62px minmax(0, 1fr) 200px; }
+.madde-foto { grid-column: 3; grid-row: 1; align-self: start; margin-top: 4px; }
+.madde-foto img { aspect-ratio: 16/11; object-fit: cover; border-radius: 10px; }
+.one-cikan { margin: 22px 0 6px; padding-bottom: 26px; border-bottom: 4px solid var(--ink); }
+.one-cikan .kart h3 { font-size: 29px; }
 .dosya-bag { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 800; text-decoration: none; background: var(--ink); color: var(--sari); border-radius: 7px; padding: 5px 10px; }
 .gun-gez { display: flex; justify-content: space-between; gap: 16px; margin: 28px 0 10px; padding-top: 16px; border-top: 4px solid var(--ink); font-weight: 800; }
 .gun-gez a { text-decoration: none; } .gun-gez a:hover { text-decoration: underline; text-decoration-color: var(--sari); text-decoration-thickness: 4px; }
@@ -84,11 +89,11 @@ img { max-width: 100%; }
 /* dosya satırları (tarih · başlık · küçük görsel) */
 .satirlar { display: grid; }
 .satirlar.iki { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-.satir { display: grid; grid-template-columns: 44px minmax(0, 1fr) 104px; gap: 14px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--cizgi); text-decoration: none; }
+.satir { display: grid; grid-template-columns: 44px minmax(0, 1fr) 128px; gap: 14px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--cizgi); text-decoration: none; }
 .satir time { text-align: center; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--ikincil); line-height: 1.1; }
 .satir time b { display: block; font-family: var(--baslik); font-weight: 900; font-size: 30px; line-height: 0.95; color: var(--ink); letter-spacing: 0; }
 .satir h3 { font-family: var(--baslik); font-weight: 800; font-size: 21px; line-height: 1.06; margin: 6px 0 0; }
-.satir img { width: 104px; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; border: 1px solid var(--cizgi); display: block; }
+.satir img { width: 128px; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; border: 1px solid var(--cizgi); display: block; }
 .satir .etiket { font-size: 10px; padding: 1px 6px; }
 
 /* haftalık bülten */
@@ -154,6 +159,7 @@ figure { margin: 0; } figure img { width: 100%; height: auto; border-radius: 12p
 @media (max-width: 960px) {
   .ana-izgara, .haber-izgara { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .izgara.uc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .one-cikan .kart:nth-child(3) { display: none; }
   .satirlar.iki { grid-template-columns: minmax(0, 1fr); }
   .ayak .ic { grid-template-columns: 1fr 1fr; }
   .haber h1 { font-size: 44px; } .sayfa-bas { font-size: 44px; }
@@ -170,10 +176,12 @@ figure { margin: 0; } figure img { width: 100%; height: auto; border-radius: 12p
   .ic { padding: 0 16px; }
   .bas nav { margin: 0 -16px; padding: 0 16px; }
   .izgara.uc { grid-template-columns: minmax(0, 1fr); }
+  .one-cikan { display: none; }
   .tarih-serit .ic { flex-wrap: wrap; gap: 2px 14px; padding-top: 7px; padding-bottom: 7px; }
   .tarih-serit .sosyal { margin-left: 0; width: 100%; gap: 14px; }
   .tarih-serit .hava { width: 100%; gap: 12px; } .tarih-serit .hava em { display: none; }
-  .akis .madde { grid-template-columns: 50px minmax(0, 1fr); gap: 0 10px; }
+  .akis .madde, .akis .madde.fotolu { grid-template-columns: 50px minmax(0, 1fr); gap: 0 10px; }
+  .madde-foto { grid-column: 1 / -1; grid-row: auto; order: -1; margin: 0 0 12px; } .madde-foto img { aspect-ratio: 16/9; }
   .akis .madde > time { font-size: 21px; } .akis .madde h3 { font-size: 24px; }
   .satir { grid-template-columns: 38px minmax(0, 1fr) 84px; gap: 10px; } .satir img { width: 84px; } .satir h3 { font-size: 19px; }
   .bulten-serit { flex-wrap: wrap; gap: 8px 14px; } .bulten-serit em { margin-left: 0; }
